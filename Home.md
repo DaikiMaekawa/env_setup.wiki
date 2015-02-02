@@ -1,3 +1,3 @@
 Welcome to the myenv-setup wiki!
 
-{{https://raw.githubusercontent.com/DaikiMaekawa/myenv-setup/master/doc/webdav_client.md}}
+{{https://github.com/DaikiMaekawa/myenv-setup/blob/master/doc/webdav_client.md}}
